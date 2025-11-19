@@ -1,0 +1,6 @@
+﻿  MyForm.cpp
+C:\Users\Roman\source\repos\ConvertValutFINALVERSION\ConvertValutFINALVERSION\MyForm.h(516,22): warning C4101: ex: неиспользованная локальная переменная
+  (компиляция исходного файла "MyForm.cpp")
+  
+  MyForm.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  ConvertValutFINALVERSION.vcxproj -> C:\Users\Roman\source\repos\ConvertValutFINALVERSION\x64\Debug\ConvertValutFINALVERSION.exe
